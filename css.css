@@ -1,0 +1,1282 @@
+/* ================= إعدادات عامة ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b0c10;
+    color: #c5c6c7;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ================= الهيدر (Header) ================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f2833;
+    padding: 15px 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: capitalize;
+    transition: color 0.3s ease;
+}
+
+header ul li a:hover,
+header ul li a.active {
+    color: #66fcf1;
+}
+
+/* ضبط صورة الهيدر المصغرة */
+header .input img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top; /* يركز على الوجه في الصورة */
+    border: 2px solid #66fcf1;
+    transition: transform 0.3s ease;
+}
+
+header .input img:hover {
+    transform: scale(1.1);
+}
+
+/* ================= المحتوى الرئيسي ================= */
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+/* ================= قسم الترحيب والصورة (Hero) ================= */
+.hero-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    width: 100%;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+    text-align: left;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    color: #ffffff;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.hero-text h1 span {
+    color: #66fcf1;
+    text-shadow: 0 0 15px rgba(102, 252, 241, 0.3);
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #c5c6c7;
+}
+
+/* تنسيق الزر */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: transparent;
+    color: #66fcf1;
+    border: 2px solid #66fcf1;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #66fcf1;
+    color: #0b0c10;
+    box-shadow: 0 0 15px rgba(102, 252, 241, 0.5);
+}
+
+/* ضبط صورتك الشخصية الكبيرة */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 310px;
+    height: 410px;
+    object-fit: cover; /* يمنع مط أو تشويه أبعاد الصورة */
+    object-position: center 15%; /* يظهر جسمك بالكامل من الرأس للحذاء بشكل متوازن */
+    border-radius: 20px;
+    border: 3px solid #66fcf1;
+    box-shadow: 0 0 30px rgba(102, 252, 241, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-image img:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 40px rgba(102, 252, 241, 0.5);
+}
+
+/* ================= الفوتر (Footer) ================= */
+footer {
+    background-color: #1f2833;
+    text-align: center;
+    padding: 20px;
+    color: #c5c6c7;
+    border-top: 1px solid #2c3846;
+}
+
+/* ================= التجاوب مع شاشات الموبايل ================= */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    header ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-wrapper {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-image img {
+        width: 250px;
+        height: 330px;
+    }
+}
+
+/* ================= إعدادات عامة ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b0c10;
+    color: #c5c6c7;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ================= الهيدر (Header) ================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f2833;
+    padding: 15px 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: capitalize;
+    transition: color 0.3s ease;
+}
+
+header ul li a:hover,
+header ul li a.active {
+    color: #66fcf1;
+}
+
+/* صورة الهيدر المصغرة */
+header .input img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 15%;
+    border: 2px solid #66fcf1;
+    transition: transform 0.3s ease;
+}
+
+header .input img:hover {
+    transform: scale(1.1);
+}
+
+/* ================= المحتوى الرئيسي ================= */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+/* ================= الأزرار والعناوين ================= */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: transparent;
+    color: #66fcf1;
+    border: 2px solid #66fcf1;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #66fcf1;
+    color: #0b0c10;
+    box-shadow: 0 0 15px rgba(102, 252, 241, 0.5);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.4rem;
+    color: #ffffff;
+    margin-bottom: 40px;
+}
+
+/* ================= صفحة الترحيب (index.html) ================= */
+.hero-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+    text-align: left;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    color: #ffffff;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.hero-text h1 span {
+    color: #66fcf1;
+    text-shadow: 0 0 15px rgba(102, 252, 241, 0.3);
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #c5c6c7;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 310px;
+    height: 410px;
+    object-fit: cover;
+    object-position: center 15%;
+    border-radius: 20px;
+    border: 3px solid #66fcf1;
+    box-shadow: 0 0 30px rgba(102, 252, 241, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-image img:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 40px rgba(102, 252, 241, 0.5);
+}
+
+/* ================= الصفحة الرئيسية (home.html) ================= */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: #1f2833;
+    padding: 30px;
+    border-radius: 10px;
+    border-top: 3px solid #66fcf1;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+/* ================= صفحة الفريق (about.html) ================= */
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.team-card {
+    background-color: #1f2833;
+    padding: 35px 25px;
+    border-radius: 15px;
+    text-align: center;
+    border-top: 4px solid #66fcf1;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(102, 252, 241, 0.25);
+}
+
+.team-img img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #66fcf1;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(102, 252, 241, 0.2);
+}
+
+/* ضبط زاوية التركيز لكل عضو */
+.img-ashraf {
+    object-position: center 15%;
+}
+
+.img-mohamed {
+    object-position: center 42%;
+}
+
+.img-ahmed {
+    object-position: center 35%;
+}
+
+.team-card h3 {
+    color: #ffffff;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.team-card .role {
+    display: block;
+    color: #66fcf1;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.team-card p {
+    color: #c5c6c7;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.about-action {
+    text-align: center;
+    margin-top: 45px;
+}
+
+/* ================= تسجيل الدخول والتسجيل (login & register) ================= */
+.form-box {
+    background-color: #1f2833;
+    padding: 40px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.form-box h2 {
+    color: #ffffff;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.form-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-box input {
+    padding: 12px 15px;
+    border: 1px solid #45a29e;
+    background-color: #0b0c10;
+    color: #ffffff;
+    border-radius: 5px;
+    outline: none;
+}
+
+.form-box input:focus {
+    border-color: #66fcf1;
+}
+
+.form-link {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+.form-link a {
+    color: #66fcf1;
+    text-decoration: none;
+}
+
+/* ================= الفوتر (Footer) ================= */
+footer {
+    background-color: #1f2833;
+    text-align: center;
+    padding: 20px;
+    color: #c5c6c7;
+    border-top: 1px solid #2c3846;
+}
+
+/* ================= التجاوب مع شاشات الموبايل ================= */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    header ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-wrapper {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-image img {
+        width: 250px;
+        height: 330px;
+    }
+}
+
+/* ================= إعدادات عامة ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b0c10;
+    color: #c5c6c7;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ================= الهيدر (Header) ================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f2833;
+    padding: 15px 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: capitalize;
+    transition: color 0.3s ease;
+}
+
+header ul li a:hover,
+header ul li a.active {
+    color: #66fcf1;
+}
+
+header .input img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 15%;
+    border: 2px solid #66fcf1;
+    transition: transform 0.3s ease;
+}
+
+header .input img:hover {
+    transform: scale(1.1);
+}
+
+/* ================= المحتوى الرئيسي ================= */
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+/* ================= صندوق تسجيل الدخول (Login Box) ================= */
+.form-box {
+    background-color: #1f2833;
+    padding: 40px 35px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 420px;
+    border-top: 4px solid #66fcf1;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.form-box h2 {
+    color: #ffffff;
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+.form-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-box input {
+    padding: 14px 15px;
+    border: 1px solid #45a29e;
+    background-color: #0b0c10;
+    color: #ffffff;
+    font-size: 1rem;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-box input::placeholder {
+    color: #88929b;
+}
+
+.form-box input:focus {
+    border-color: #66fcf1;
+    box-shadow: 0 0 8px rgba(102, 252, 241, 0.3);
+}
+
+/* زر تسجيل الدخول */
+.btn {
+    padding: 13px;
+    background-color: transparent;
+    color: #66fcf1;
+    border: 2px solid #66fcf1;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #66fcf1;
+    color: #0b0c10;
+    box-shadow: 0 0 15px rgba(102, 252, 241, 0.5);
+}
+
+/* رابط إنشاء حساب جديد */
+.form-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.95rem;
+    color: #c5c6c7;
+}
+
+.form-link a {
+    color: #66fcf1;
+    text-decoration: none;
+    font-weight: 600;
+    transition: text-decoration 0.3s ease;
+}
+
+.form-link a:hover {
+    text-decoration: underline;
+}
+/* تنسيق زر رقم الهاتف */
+.phone-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 26px;
+    background-color: #1f2833;
+    color: #66fcf1;
+    border: 2px solid #66fcf1;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.phone-btn:hover {
+    background-color: #66fcf1;
+    color: #0b0c10;
+    box-shadow: 0 0 18px rgba(102, 252, 241, 0.5);
+    transform: translateY(-3px);
+}
+
+/* تنسيق خاص إذا اخترت زر الواتساب بلونه الأخضر المميز */
+.phone-btn.whatsapp {
+    border-color: #25D366;
+    color: #25D366;
+}
+
+.phone-btn.whatsapp:hover {
+    background-color: #25D366;
+    color: #0b0c10;
+    box-shadow: 0 0 18px rgba(37, 211, 102, 0.5);
+}
+
+
+/* ================= الفوتر (Footer) ================= */
+footer {
+    background-color: #1f2833;
+    text-align: center;
+    padding: 20px;
+    color: #c5c6c7;
+    border-top: 1px solid #2c3846;
+}
+
+/* ================= التجاوب مع شاشات الموبايل ================= */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    header ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .form-box {
+        padding: 30px 20px;
+    }
+}
+
+
+/* ================= إعدادات عامة ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b0c10;
+    color: #c5c6c7;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ================= الهيدر (Header) ================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f2833;
+    padding: 15px 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: capitalize;
+    transition: color 0.3s ease;
+}
+
+header ul li a:hover,
+header ul li a.active {
+    color: #66fcf1;
+}
+
+header .input img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 15%;
+    border: 2px solid #66fcf1;
+    transition: transform 0.3s ease;
+}
+
+header .input img:hover {
+    transform: scale(1.1);
+}
+
+/* ================= المحتوى الرئيسي ================= */
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* ================= صندوق إنشاء الحساب (Register Box) ================= */
+.form-box {
+    background-color: #1f2833;
+    padding: 35px 35px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 450px; /* أوسع قليلاً ليناسب تعدد الحقول في التسجيل */
+    border-top: 4px solid #66fcf1;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.form-box h2 {
+    color: #ffffff;
+    margin-bottom: 22px;
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+.form-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-box input {
+    padding: 13px 15px;
+    border: 1px solid #45a29e;
+    background-color: #0b0c10;
+    color: #ffffff;
+    font-size: 0.98rem;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-box input::placeholder {
+    color: #88929b;
+}
+
+.form-box input:focus {
+    border-color: #66fcf1;
+    box-shadow: 0 0 8px rgba(102, 252, 241, 0.3);
+}
+
+/* زر إنشاء الحساب */
+.btn {
+    margin-top: 5px;
+    padding: 13px;
+    background-color: transparent;
+    color: #66fcf1;
+    border: 2px solid #66fcf1;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #66fcf1;
+    color: #0b0c10;
+    box-shadow: 0 0 15px rgba(102, 252, 241, 0.5);
+}
+
+/* رابط تسجيل الدخول */
+.form-link {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 0.95rem;
+    color: #c5c6c7;
+}
+
+.form-link a {
+    color: #66fcf1;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.form-link a:hover {
+    text-decoration: underline;
+}
+
+/* ================= الفوتر (Footer) ================= */
+footer {
+    background-color: #1f2833;
+    text-align: center;
+    padding: 20px;
+    color: #c5c6c7;
+    border-top: 1px solid #2c3846;
+}
+
+/* ================= التجاوب مع شاشات الموبايل ================= */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    header ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .form-box {
+        padding: 28px 20px;
+    }
+}
+
+
+/* ================= إعدادات عامة ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b0c10;
+    color: #c5c6c7;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ================= الهيدر (Header) ================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f2833;
+    padding: 15px 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: capitalize;
+    transition: color 0.3s ease;
+}
+
+header ul li a:hover,
+header ul li a.active {
+    color: #66fcf1;
+}
+
+header .input img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 15%;
+    border: 2px solid #66fcf1;
+    transition: transform 0.3s ease;
+}
+
+header .input img:hover {
+    transform: scale(1.1);
+}
+
+/* ================= المحتوى الرئيسي ================= */
+main {
+    flex: 1;
+    padding: 50px 20px;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.home-section {
+    margin-bottom: 65px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #ffffff;
+    margin-bottom: 35px;
+}
+
+/* ================= بطاقات الخدمات والمشاريع ================= */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 25px;
+}
+
+.card,
+.project-card {
+    background-color: #1f2833;
+    padding: 30px 25px;
+    border-radius: 12px;
+    border-top: 4px solid #66fcf1;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover,
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(102, 252, 241, 0.2);
+}
+
+.card-icon {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.card h3,
+.project-card h3 {
+    color: #ffffff;
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.card p,
+.project-card p {
+    color: #c5c6c7;
+    font-size: 0.98rem;
+}
+
+/* وسوم التقنيات في المشاريع */
+.project-card p {
+    margin-bottom: 18px;
+}
+
+.tech-tag {
+    display: inline-block;
+    background-color: #0b0c10;
+    color: #66fcf1;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-right: 8px;
+    border: 1px solid #45a29e;
+}
+
+/* ================= قسم التواصل المباشر (CTA) ================= */
+.contact-cta {
+    background-color: #1f2833;
+    padding: 40px 25px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #2c3846;
+}
+
+.contact-cta h3 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.contact-cta p {
+    color: #c5c6c7;
+    margin-bottom: 25px;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.phone-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 26px;
+    background-color: #0b0c10;
+    color: #66fcf1;
+    border: 2px solid #66fcf1;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.phone-btn:hover {
+    background-color: #66fcf1;
+    color: #0b0c10;
+    box-shadow: 0 0 15px rgba(102, 252, 241, 0.4);
+}
+
+.phone-btn.whatsapp {
+    border-color: #25D366;
+    color: #25D366;
+}
+
+.phone-btn.whatsapp:hover {
+    background-color: #25D366;
+    color: #0b0c10;
+    box-shadow: 0 0 15px rgba(37, 211, 102, 0.4);
+}
+
+/* ================= الفوتر (Footer) ================= */
+footer {
+    background-color: #1f2833;
+    text-align: center;
+    padding: 20px;
+    color: #c5c6c7;
+    border-top: 1px solid #2c3846;
+}
+
+/* ================= التجاوب مع شاشات الموبايل ================= */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    header ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+
+/* ================= تنسيقات صفحة المشاريع (projects.html) ================= */
+.tags {
+    margin: 15px 0 20px;
+}
+
+.small-btn {
+    padding: 8px 18px;
+    font-size: 0.9rem;
+}
+
+/* ================= تنسيقات صفحة الباقات (services.html) ================= */
+.pricing-card {
+    background-color: #1f2833;
+    padding: 35px 25px;
+    border-radius: 12px;
+    text-align: center;
+    border-top: 4px solid #45a29e;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.pricing-card.featured {
+    border-top: 4px solid #66fcf1;
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(102, 252, 241, 0.2);
+}
+
+.pricing-card:hover {
+    transform: translateY(-8px);
+}
+
+.pricing-card h3 {
+    color: #ffffff;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.pricing-card .price {
+    color: #66fcf1;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.pricing-card ul {
+    list-style: none;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.pricing-card ul li {
+    padding: 8px 0;
+    border-bottom: 1px solid #2c3846;
+    font-size: 0.95rem;
+}
+
+/* ================= تنسيقات صفحة تواصل معنا (contact.html) ================= */
+.contact-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.contact-info {
+    flex: 1;
+}
+
+.contact-info h3 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin-bottom: 25px;
+    font-size: 1.05rem;
+}
+
+.contact-info strong {
+    color: #66fcf1;
+}
+
+.direct-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 280px;
+}
+
+.contact-form {
+    flex: 1;
+    margin: 0;
+}
+
+.form-box textarea {
+    padding: 13px 15px;
+    border: 1px solid #45a29e;
+    background-color: #0b0c10;
+    color: #ffffff;
+    font-size: 0.98rem;
+    border-radius: 6px;
+    outline: none;
+    resize: vertical;
+    font-family: inherit;
+}
+
+.form-box textarea:focus {
+    border-color: #66fcf1;
+}
+
+@media (max-width: 768px) {
+    .contact-wrapper {
+        flex-direction: column;
+    }
+    .direct-links {
+        max-width: 100%;
+    }
+    .pricing-card.featured {
+        transform: none;
+    }
+}
